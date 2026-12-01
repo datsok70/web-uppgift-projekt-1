@@ -1,0 +1,94 @@
+/* =========================
+   CSS GRID - NYA UPPGIFTEN
+   ========================= */
+
+   body {
+    background-color: #eeeeee;
+}
+
+/* Huvudlayout */
+main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+/* Sektionerna */
+section {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+/* YouTube tar hela bredden */
+#youtube {
+    grid-column: span 2;
+}
+
+/* Filmsektionen */
+.filmer {
+    grid-column: span 2;
+}
+
+/* Filmkort */
+.filmgalleri {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    text-align: left;
+}
+
+.film {
+    background-color: #eeeeee;
+    padding: 1rem;
+    border-radius: 12px;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.film a {
+    color: crimson;
+    font-weight: bold;
+}
+
+/* Länk i brödtext */
+.inline-link {
+    color: crimson;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.inline-link:hover {
+    color: blue;
+}
+
+/* Bilder */
+img {
+    max-width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: crimson;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Mobilanpassning */
+@media (max-width: 650px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #youtube,
+    .filmer {
+        grid-column: span 1;
+    }
+
+    .filmgalleri {
+        grid-template-columns: 1fr;
+    }
+}
